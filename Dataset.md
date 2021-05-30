@@ -13,3 +13,8 @@ On terminal run the following command
 ```
 
 ```
+### To record the new rosbag
+
+```
+> rosbag record /odom /ground_truth/state /camera/depth/image_raw /camera/depth/camera_info /scan /tf
+```
