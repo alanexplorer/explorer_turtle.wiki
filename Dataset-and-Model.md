@@ -1,3 +1,5 @@
+# Dataset
+
 We created a dataset through the ROSBAG of the topics:
 
 1. Odometry
@@ -18,3 +20,5 @@ On terminal run the following command
 ```
 > rosbag record /odom /ground_truth/state /camera/depth/image_raw /camera/depth/camera_info /scan /tf
 ```
+# Gazebo Model
+
