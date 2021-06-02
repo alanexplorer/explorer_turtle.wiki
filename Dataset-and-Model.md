@@ -14,8 +14,7 @@ We created a dataset through the ROSBAG of the topics:
 On terminal run the following command
 
 ```
-rosbag play ride --clock
-
+rosbag play ride.bag --clock
 ```
 
 # Gazebo Model
