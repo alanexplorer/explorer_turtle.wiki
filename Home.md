@@ -13,7 +13,7 @@ This project uses the extended kalman filter to provide the robot's location wit
 
 # How Run
 
-## Run Simulation
+## Run on simulation
 ### Terminal tab 1
 ```
 > roslaunch explorer_turtle turtlebot_start.launch
