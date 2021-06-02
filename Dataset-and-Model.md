@@ -19,4 +19,4 @@ rosbag play ride.bag --clock
 
 # Gazebo Model
 
-![Gazebo environment](https://ibb.co/Zh4WY4b)
+![Gazebo environment](https://i.ibb.co/Xz0S30G/Screenshot-from-2021-05-30-12-09-38.png)
