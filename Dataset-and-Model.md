@@ -14,13 +14,9 @@ We created a dataset through the ROSBAG of the topics:
 On terminal run the following command
 
 ```
-rosbag play name --clock
+rosbag play ride --clock
 
 ```
-### To record the new rosbag
 
-```
-> rosbag record /odom /ground_truth/state /explorer/marker /scan /amcl_pose /explorer/pose_filtered
-```
 # Gazebo Model
 
