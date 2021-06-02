@@ -9,7 +9,7 @@ We created a dataset through the ROSBAG of the topics:
 5. /amcl_pose (compare with AMCL)
 6. /explorer/pose_filtered
 
-### How run
+## How run
 
 On terminal run the following command
 
@@ -19,3 +19,4 @@ rosbag play ride.bag --clock
 
 # Gazebo Model
 
+![Gazebo environment](https://ibb.co/Zh4WY4b)
